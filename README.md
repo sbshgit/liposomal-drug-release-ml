@@ -1,27 +1,65 @@
-# liposomal-drug-release-ml
-Predictive Modeling of Drug Release from Liposomal Nano-Anticancer Drugs Using Advanced Machine Learning Techniques and TreeSHAP for Interpretability
-# Predictive Modeling of Drug Release from Liposomal Nano-Anticancer Drugs
+# 💊 Liposomal Drug Release — Machine Learning
 
-This repository contains all code and data supporting the article **“Predictive Modeling of Drug Release from Liposomal Nano-Anticancer Drugs Using Advanced Machine Learning Techniques and TreeSHAP for Interpretability”** by Saba Shiranirad _et al._ .
+<p align="center">
+  <b>Predictive modeling of drug release from liposomal nano-anticancer drugs using advanced machine learning and TreeSHAP.</b>
+</p>
 
----
-
-## 📖 Overview
-
-In this work, we:
-
-- Collected _in vitro_ release profiles for 7 unique liposomal anticancer formulations (480 measurements) by digitizing published plots.
-- Calculated 24 input features, including physicochemical descriptors (via RDKit) and experimental conditions.
-- Applied **nine** machine-learning algorithms (Lasso, PLS, SVR, k-NN, DT, RF, XGB, LGBM, NGB) within a nested cross-validation framework to predict fractional drug release.
-- Identified **Natural Gradient Boosting (NGBRegressor)** as the best performer (MAE = 5.11).
-- Used **TreeSHAP** to interpret feature contributions and highlight key drivers of release kinetics (e.g., % release at 1 h, time, drug-to-lipid ratio, concentration, encapsulation efficiency).
+<p align="center">
+  <a href="https://ieeexplore.ieee.org/document/11014981">
+    <img src="https://img.shields.io/badge/📄%20Read%20the%20Article-111111?style=for-the-badge&labelColor=111111&color=111111" alt="Read the Article">
+  </a>
+</p>
 
 ---
 
+## 🧬 Overview
+
+This repository contains the **code and data** supporting the study:
+
+> **Predictive Modeling of Drug Release from Liposomal Nano-Anticancer Drugs Using Advanced Machine Learning Techniques and TreeSHAP for Interpretability**
+
+The project develops an interpretable machine-learning framework for predicting **in vitro drug release** from liposomal nano-anticancer formulations by integrating formulation characteristics, physicochemical descriptors, and experimental conditions.
+
+### 🔬 What the repository includes
+
+- **480** experimentally derived drug-release measurements
+- **7** unique liposomal anticancer formulations
+- **24** predictive input features
+- Molecular and physicochemical descriptors generated using **RDKit**
+- Multiple regression algorithms:
+  `Lasso` · `PLS` · `SVR` · `k-NN` · `DT` · `RF` · `XGBoost` · `LightGBM` · `NGBoost`
+- **Nested cross-validation** for model development and evaluation
+- **TreeSHAP** for model interpretation and feature contribution analysis
+
+### ⚙️ Workflow
+
+**Liposomal formulation data → Feature engineering → Nested cross-validation → ML model comparison → Drug-release prediction → TreeSHAP interpretation**
+
+The framework is designed not only to predict release behavior, but also to reveal the formulation and experimental factors contributing to model predictions.
+
+### 🧠 Interpretability
+
+TreeSHAP is used to investigate the contribution of individual features to predicted drug release, providing an interpretable view of relationships involving variables such as:
+
+`Release at 1 h` · `Time` · `Drug-to-lipid ratio` · `Drug concentration` · `Encapsulation efficiency`
+
 ---
 
-## 📑 Citation
-If you use this code or data, please cite:
+## 📑 Publication
 
-S. Shiranirad and Z. Barzegar, "Predictive Modeling of Drug Release from Liposomal Nano-Anticancer Drugs Using Advanced Machine Learning Techniques and TreeSHAP for Interpretability," 2025 Eighth International Women in Data Science Conference at Prince Sultan University (WiDS PSU), Riyadh, Saudi Arabia, 2025, pp. 222-228, doi: 10.1109/WiDS-PSU64963.2025.00052.
+**S. Shiranirad and Z. Barzegar**,  
+*Predictive Modeling of Drug Release from Liposomal Nano-Anticancer Drugs Using Advanced Machine Learning Techniques and TreeSHAP for Interpretability.*
 
+**2025 Eighth International Women in Data Science Conference at Prince Sultan University (WiDS PSU)**, Riyadh, Saudi Arabia, 2025, pp. 222–228.
+
+<p align="center">
+  <a href="https://doi.org/10.1109/WiDS-PSU64963.2025.00052">
+    <img src="https://img.shields.io/badge/DOI-10.1109%2FWiDS--PSU64963.2025.00052-111111?style=flat-square" alt="DOI">
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>Code and data for reproducible, interpretable prediction of liposomal drug-release behavior.</i>
+</p>
