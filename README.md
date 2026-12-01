@@ -66,7 +66,7 @@ TreeSHAP is used to investigate the contribution of individual features to predi
 
 <br>
 
-![ WiDS Certificate] ( WiDS%20Certificate.jpg)
+![WiDS Certificate](WiDS%20Certificate.jpg)
 
 <br>
 
