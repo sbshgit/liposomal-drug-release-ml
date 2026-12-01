@@ -10,6 +10,12 @@
   </a>
 </p>
 
+<br>
+
+![Graphical Abstract](Graphical%20Abstract.png)
+
+<br>
+
 ---
 
 ## 🧬 Overview
